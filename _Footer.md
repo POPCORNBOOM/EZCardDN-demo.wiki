@@ -1,1 +1,1 @@
-EZCARD 
+简单卡牌 EZCard
